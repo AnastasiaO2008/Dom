@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>5 задач по DOM</title>
+
+  <!-- Подключаем CSS-файл -->
+  <link rel="stylesheet" href="work.css">
+</head>
+<body>
+
+  <!-- ЗАДАЧА 1 -->
+  <section>
+    <h2>Задача 1. Переключатель темы</h2>
+    <button id="themeBtn">Тёмная тема</button>
+    <div id="page" class="page">
+      <p>Текст страницы</p>
+    </div>
+  </section>
+
+  <!-- ЗАДАЧА 3 -->
+  <section>
+    <h2>Задача 3. Список дел</h2>
+    <input id="todoInput" type="text" placeholder="Новая задача">
+    <button id="todoAddBtn">Добавить</button>
+    <ul id="todoList"></ul>
+  </section>
+
+  <!-- ЗАДАЧА 4 -->
+  <section>
+    <h2>Задача 4. Фильтр карточек</h2>
+    <input id="search" type="text" placeholder="Поиск...">
+    <div id="cards">
+      <div class="card">Яблоко</div>
+      <div class="card">Банан</div>
+      <div class="card">Апельсин</div>
+      <div class="card">Груша</div>
+      <div class="card">Киви</div>
+      <div class="card">Манго</div>
+    </div>
+  </section>
+
+  <!-- ЗАДАЧА 6 -->
+  <section>
+    <h2>Задача 6. Форма с валидацией</h2>
+    <form id="myForm">
+      <p>
+        Имя: <input id="nameInput" type="text">
+        <div id="nameError" class="error"></div>
+      </p>
+      <p>
+        Email: <input id="emailInput" type="text">
+        <div id="emailError" class="error"></div>
+      </p>
+      <button type="submit">Отправить</button>
+    </form>
+    <div id="successMsg" class="success" hidden>Успешно</div>
+  </section>
+
+  <!-- ЗАДАЧА 8 -->
+  <section>
+    <h2>Задача 8. Таймер</h2>
+    <button id="startBtn">Старт</button>
+    <button id="stopBtn">Стоп</button>
+    <div id="timer">10</div>
+  </section>
+
+  <!-- Подключаем JS-файл -->
+  <script src="work.js"></script>
+</body>
+</html>

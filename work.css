@@ -1,0 +1,59 @@
+body {
+    font-family: sans-serif;
+    max-width: 700px;
+    margin: 20px auto;
+    padding: 0 15px;
+  }
+  
+  section {
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin-bottom: 20px;
+  }
+  
+  h2 {
+    margin-top: 0;
+    font-size: 18px;
+  }
+  
+  /* Задача 1 */
+  .page {
+    padding: 15px;
+    background: white;
+    color: black;
+  }
+  .page.dark {
+    background: #222;
+    color: white;
+  }
+  
+  /* Задача 4 */
+  .card {
+    display: inline-block;
+    padding: 10px 15px;
+    border: 1px solid #ccc;
+    margin: 5px;
+  }
+  .card[hidden] {
+    display: none;
+  }
+  
+  /* Задача 6 */
+  .error {
+    color: red;
+    font-size: 13px;
+  }
+  .success {
+    color: green;
+    font-weight: bold;
+  }
+  
+  /* Задача 8 */
+  #timer {
+    font-size: 36px;
+    font-weight: bold;
+    margin: 10px 0;
+  }
+  #timer.finished {
+    color: red;
+  }
